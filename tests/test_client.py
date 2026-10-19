@@ -270,3 +270,13 @@ async def test_async_transcript_and_errors():
     async with AsyncFamulor(api_key="fam_test") as c:
         with pytest.raises(famulor.NotFoundError):
             await c.calls.transcript("c9")
+
+
+def test_status_literals_match_api_enums():
+    # Allowed values as reported by the live API's 400 validation messages (checked 2026-10-19).
+    from typing import get_args
+
+    from famulor.types import CallStatus, CampaignStatus
+
+    assert list(get_args(CallStatus)) == ["queued", "ringing", "in_progress", "completed", "failed", "no_answer", "busy"]
+    assert list(get_args(CampaignStatus)) == ["draft", "scheduled", "running", "paused", "completed", "archived"]

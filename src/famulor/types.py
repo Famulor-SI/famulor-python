@@ -10,7 +10,7 @@ from typing import Any, Dict, List, Literal, Optional, TypedDict
 
 CallStatus = Literal["queued", "ringing", "in_progress", "completed", "failed", "no_answer", "busy"]
 CallDirection = Literal["inbound", "outbound", "web"]
-CampaignStatus = Literal["draft", "running", "paused", "completed", "archived"]
+CampaignStatus = Literal["draft", "scheduled", "running", "paused", "completed", "archived"]
 
 
 class Pagination(TypedDict, total=False):
