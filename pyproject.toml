@@ -35,7 +35,7 @@ dev = ["pytest>=8", "pytest-asyncio>=0.23", "respx>=0.21", "mypy>=1.10", "ruff>=
 [project.urls]
 Homepage = "https://www.famulor.io"
 Documentation = "https://docs.famulor.io/api-reference/introduction"
-Source = "https://github.com/bekservice/famulor-python"
+Source = "https://github.com/Famulor-SI/famulor-python"
 Changelog = "https://docs.famulor.io/changelog"
 
 [tool.hatch.version]

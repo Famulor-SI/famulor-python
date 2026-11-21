@@ -1,7 +1,7 @@
 # Publishes to PyPI via Trusted Publishing (OIDC) – no API token is stored.
 # Runs only when a version tag like v0.1.0 is pushed.
 # One-time setup on pypi.org: add a (pending) trusted publisher for project "famulor"
-#   owner: bekservice, repository: famulor-python, workflow: publish.yml, environment: pypi
+#   owner: Famulor-SI, repository: famulor-python, workflow: publish.yml, environment: pypi
 name: publish
 on:
   push:
