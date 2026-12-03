@@ -11,6 +11,22 @@ pip install famulor
 
 Requires Python 3.9+ and a workspace with **API Access**.
 
+## First request: list assistants
+
+Set `FAMULOR_API_KEY` in your environment without committing it to source control, then try:
+
+```python
+import os
+
+from famulor import Famulor
+
+client = Famulor(api_key=os.environ["FAMULOR_API_KEY"])
+for assistant in client.assistants.list(limit=5):
+    print(assistant["id"], assistant["name"])
+```
+
+This request is read-only. For a template you can review or import, see [Famulor Examples](https://github.com/Famulor-SI/examples).
+
 ## Authentication
 
 Create a workspace API key under **Settings → API & MCP** (`fam_...`), or use an OAuth 2.0 access
